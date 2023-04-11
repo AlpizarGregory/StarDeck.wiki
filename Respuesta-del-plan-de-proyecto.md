@@ -97,7 +97,7 @@ gantt
         Ajustar efectos de las cartas en los planetas       :08-05-2023, 28d
 
     section Sprints 5 y 6
-        Hacer pruebas de optimización y funcionamiento              :05-06-2023, 28d
-        Establecer alcance máximo del software con el cliente       :05-06-2023, 28d
-        Interpretar el trabajo realizado y observar el desempeño    :05-06-2023, 28d
+        Hacer pruebas de optimización y funcionamiento      :05-06-2023, 28d
+        Establecer alcance máximo del software              :05-06-2023, 28d
+        Analizar el trabajo realizado                       :05-06-2023, 28d
 ```
