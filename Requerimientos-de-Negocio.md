@@ -25,18 +25,18 @@ La empresa, posee además la experiencia suficiente para lanzar el juego al merc
 ## Matriz de Stakeholders
 
 | Stakeholder| Clasificación D.A.N.C.E | Valor | Intereses |
-|:-------------|:---------------:|:-------------|:-------------:|
-| Jugadores | 2          | Financiamiento y uso del juego       | ''''''''''''''''''''''''' |
+|:-------------|:---------------:|:-------------|:-------------|
+| Jugadores | N          | Financiamiento y uso del juego       | ''''''''''''''''''''''''' |
 | Equipo de Desarrollo | N          | Desarrollo general del juego| '''''''''''''''''''''''''|
-| Equipo de Plataforma de Pagos | 2          | Desarrollo de la plataforma de pagos en el juego       | '''''''''''''''''''''''''|
+| Equipo de Plataforma de Pagos | N          | Desarrollo de la plataforma de pagos en el juego       | '''''''''''''''''''''''''|
 | Equipo de Mercadeo | C          | Promoción del juego e investigación del mercado y jugadores       | '''''''''''''''''''''''''|
 | Equipo de Finanzas| D          | Garantizar uso correcto de recursos y supervisar presupuestos, gastos e ingresos según proyecciones       | '''''''''''''''''''''''''|
-| Equipo de Auditoría| 2          | Estudiar la normatividad, misión, objetivos, políticas, estrategias, planes y programas de trabajo       | '''''''''''''''''''''''''|
-| Oficina de TI | 2          | Mantenimiento de sistemas tecnológicos e infraestructura digital de la empresa.   | '''''''''''''''''''''''''|
-| Departamento Legal | 2          | Asesorar legalmente a la empresa y velar por el cumplimiento de la legislación en los respectivos países | '''''''''''''''''''''''''|
-| Departamento Recursos Humanos | C          | Gestionar y dirigir todas las actividades relacionadas con el personal de la compañía.       | '''''''''''''''''''''''''|
-| Departamento de Desarrollo de Juegos | 2          | Gestionar y velar por las actividades relacionadas con el lanzamiento, prototipado y prueba de videojuegos    | '''''''''''''''''''''''''|
-| Gobiernos de los países donde se lance el juego | 2          | Permitir la expansión del juego en el mercado | '''''''''''''''''''''''''|
+| Equipo de Auditoría| A          | Estudiar la normatividad, misión, objetivos, políticas, estrategias, planes y programas de trabajo       | '''''''''''''''''''''''''|
+| Oficina de TI | C          | Mantenimiento de sistemas tecnológicos e infraestructura digital de la empresa.   | '''''''''''''''''''''''''|
+| Departamento Legal | C          | Asesorar legalmente a la empresa y velar por el cumplimiento de la legislación en los respectivos países | Mantener un trabajo estable con ingreso adecuado. |
+| Departamento Recursos Humanos | C          | Gestionar y dirigir todas las actividades relacionadas con el personal de la compañía.       | Mantener un trabajo estable con ingreso adecuado. |
+| Departamento de Desarrollo de Juegos | D         | Gestionar y velar por las actividades relacionadas con el lanzamiento, prototipado y prueba de videojuegos    | Cumplir con su trabajo brindando a la empresa productos que le permitan obtener ganancias. |
+| Gobiernos de los países donde se lance el juego | E          | Permitir la expansión del juego en el mercado | Obtener ganancias monetarias por pago de impuestos. |
 
 
 
