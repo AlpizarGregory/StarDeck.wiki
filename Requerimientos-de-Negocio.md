@@ -28,13 +28,13 @@ La empresa, posee además la experiencia suficiente para lanzar el juego al merc
 |:-------------|:---------------:|:-------------|:-------------|
 | Jugadores | N          | Financiamiento y uso del juego       | Tener acceso a una experiencia de juego entretenida en donde el mismo pueda ir progresando y obteniendo mejores cosas |
 | Equipo de Desarrollo | N          | Desarrollo general del juego| Obtener ganancias mediante la creación del juego solicitado por el cliente|
-| Equipo de Plataforma de Pagos | N          | Desarrollo de la plataforma de pagos en el juego       | Mantener un trabajo estable con ingreso adecuado. |
-| Equipo de Mercadeo | C          | Promoción del juego e investigación del mercado y jugadores       | Mantener un trabajo estable con ingreso adecuado. |
-| Equipo de Finanzas| D          | Garantizar uso correcto de recursos y supervisar presupuestos, gastos e ingresos según proyecciones       | Mantener un trabajo estable con ingreso adecuado. |
-| Equipo de Auditoría| A          | Estudiar la normatividad, misión, objetivos, políticas, estrategias, planes y programas de trabajo       | Mantener un trabajo estable con ingreso adecuado. |
-| Oficina de TI | C          | Mantenimiento de sistemas tecnológicos e infraestructura digital de la empresa.   | Mantener un trabajo estable con ingreso adecuado. |
-| Departamento Legal | C          | Asesorar legalmente a la empresa y velar por el cumplimiento de la legislación en los respectivos países | Mantener un trabajo estable con ingreso adecuado. |
-| Departamento Recursos Humanos | C          | Gestionar y dirigir todas las actividades relacionadas con el personal de la compañía.       | Mantener un trabajo estable con ingreso adecuado. |
+| Equipo de Plataforma de Pagos | N          | Desarrollo de la plataforma de pagos en el juego       | Obtener ganancias mediante la creación de un sistema de pagos para las micro transacciones del juego |
+| Equipo de Mercadeo | C          | Promoción del juego e investigación del mercado y jugadores       | Cumplir con su trabajo brindando a la empresa las estrategias necesarias para promocionar el juego en el mercado |
+| Equipo de Finanzas| D          | Garantizar uso correcto de recursos y supervisar presupuestos, gastos e ingresos según proyecciones       | Cumplir con su trabajo brindando a la empresa la correcta gestión del presupuesto para el proyecto |
+| Equipo de Auditoría| A          | Estudiar la normatividad, misión, objetivos, políticas, estrategias, planes y programas de trabajo       | Cumplir con su trabajo brindando a la empresa la correcta gestión de los aspectos administrativos del proyecto |
+| Oficina de TI | C          | Mantenimiento de sistemas tecnológicos e infraestructura digital de la empresa.   | Cumplir con su trabajo brindando a la empresa el mantenimiento de los sistemas digitales |
+| Departamento Legal | C          | Asesorar legalmente a la empresa y velar por el cumplimiento de la legislación en los respectivos países | Cumplir con su trabajo brindando a la empresa la correcta asesoría legal necesaria |
+| Departamento Recursos Humanos | C          | Gestionar y dirigir todas las actividades relacionadas con el personal de la compañía.       | Cumplir con su trabajo brindando a la empresa la dirección del personal |
 | Departamento de Desarrollo de Juegos | D         | Gestionar y velar por las actividades relacionadas con el lanzamiento, prototipado y prueba de videojuegos    | Cumplir con su trabajo brindando a la empresa productos que le permitan obtener ganancias. |
 | Gobiernos de los países donde se lance el juego | E          | Permitir la expansión del juego en el mercado | Obtener ganancias monetarias por pago de impuestos. |
 
