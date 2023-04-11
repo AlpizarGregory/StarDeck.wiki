@@ -1,1 +1,1 @@
-Bienvenido a la Wiki de Star Deck, proyecto realizado para X-Blizzard.
+Bienvenido a la Wiki de Star Deck, proyecto realizado por Delivery Wings para X-Blizzard.
