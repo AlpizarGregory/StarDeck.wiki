@@ -25,18 +25,18 @@ La empresa, posee además la experiencia suficiente para lanzar el juego al merc
 ## Matriz de Stakeholders
 
 | Stakeholder| Clasificación D.A.N.C.E | Valor | Intereses |
-|:-------------|:---------------:|:-------------:|:-------------:|
-| Jugadores | 2          | B       | Serio|
-| Equipo de Desarrollo | N          | B       | Serio|
-| Equipo de Plataforma de Pagos | 2          | B       | Serio|
-| Equipo de Mercadeo | C          | B       | Serio|
-| Equipo de Finanzas| D          | B       | Serio|
-| Equipo de Auditoría| 2          | B       | Serio|
-| Oficina de TI | 2          | B       | Serio|
-| Departamento Legal | 2          | B       | Serio|
-| Departamento Recursos Humanos | C          | B       | Serio|
-| Departamento de Desarrollo de Juegos | 2          | B       | Serio|
-| Gobiernos de los países donde se lance el juego | 2          | B       | Serio|
+|:-------------|:---------------:|:-------------|:-------------:|
+| Jugadores | 2          | Financiamiento y uso del juego       | ''''''''''''''''''''''''' |
+| Equipo de Desarrollo | N          | Desarrollo general del juego| '''''''''''''''''''''''''|
+| Equipo de Plataforma de Pagos | 2          | Desarrollo de la plataforma de pagos en el juego       | '''''''''''''''''''''''''|
+| Equipo de Mercadeo | C          | Promoción del juego e investigación del mercado y jugadores       | '''''''''''''''''''''''''|
+| Equipo de Finanzas| D          | Garantizar uso correcto de recursos y supervisar presupuestos, gastos e ingresos según proyecciones       | '''''''''''''''''''''''''|
+| Equipo de Auditoría| 2          | Estudiar la normatividad, misión, objetivos, políticas, estrategias, planes y programas de trabajo       | '''''''''''''''''''''''''|
+| Oficina de TI | 2          | Mantenimiento de sistemas tecnológicos e infraestructura digital de la empresa.   | '''''''''''''''''''''''''|
+| Departamento Legal | 2          | Asesorar legalmente a la empresa y velar por el cumplimiento de la legislación en los respectivos países | '''''''''''''''''''''''''|
+| Departamento Recursos Humanos | C          | Gestionar y dirigir todas las actividades relacionadas con el personal de la compañía.       | '''''''''''''''''''''''''|
+| Departamento de Desarrollo de Juegos | 2          | Gestionar y velar por las actividades relacionadas con el lanzamiento, prototipado y prueba de videojuegos    | '''''''''''''''''''''''''|
+| Gobiernos de los países donde se lance el juego | 2          | Permitir la expansión del juego en el mercado | '''''''''''''''''''''''''|
 
 
 
