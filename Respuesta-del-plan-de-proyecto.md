@@ -55,3 +55,50 @@ Interpretar   el trabajo realizado y observar el desempeño | 0,25 | 0,33 | 0,5 
 </body>
 
 </html>
+
+## Diagrama de Gantt
+
+```mermaid
+gantt
+    title Diagrama de Gantt de actividades
+    dateFormat  DD-MM-YYYY
+    section Strint 0
+        Identificar usuarios        :20-03-2023, 14d
+        Analizar los requerimientos :20-03-2023, 14d
+        Dar lineamientos de trabajo :20-03-2023, 14d
+        Establecer roles            :20-03-2023, 14d
+        Priorizar requerimientos    :20-03-2023, 14d
+        Organizar requerimientos    :20-03-2023, 14d
+        Publicar Azure DevOps       :20-03-2023, 14d
+
+    section Semana Santa
+        Semana Santa                :03-04-2023, 7d
+
+
+    section Strints 1 y 2
+        Aprender HTML               :10-04-2023, 28d
+        Aprender CSS                :10-04-2023, 28d
+        Aprender React              :10-04-2023, 28d
+        Aprender CSharp             :10-04-2023, 28d
+        Aprender JavaScript         :10-04-2023, 28d
+        Desarrollar base de datos   :10-04-2023, 28d
+        Implementar API             :10-04-2023, 28d
+        Crear plataforma de creación de cuentas, inicio y cierre de sesión  :10-04-2023, 28d
+        Desarrollar interfaz para que el administrador pueda crear cartas   :10-04-2023, 28d
+
+    section Strints 3 y 4
+        Agregar interfaz para configuración de planetas     :08-05-2023, 28d
+        Implementar sistema de cartas, deck y aleatoriedad  :08-05-2023, 28d
+        Desarrollar interfaz de juego                       :08-05-2023, 28d
+        Agregar interacción con los elementos del juego     :08-05-2023, 28d
+        Agregar eventos aleatorios                          :08-05-2023, 28d
+        Agregar log de eventos                              :08-05-2023, 28d
+        Implementar sistema de turnos                       :08-05-2023, 28d
+        Ajustar efectos de las cartas en los planetas       :08-05-2023, 28d
+
+    section Sprints 5 y 6
+        Hacer pruebas de optimización y funcionamiento              :05-06-2023, 28d
+        Establecer alcance máximo del software con el cliente       :05-06-2023, 28d
+        Interpretar el trabajo realizado y observar el desempeño    :05-06-2023, 28d
+
+```
