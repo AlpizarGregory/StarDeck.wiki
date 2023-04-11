@@ -14,7 +14,7 @@ La empresa, posee además la experiencia suficiente para lanzar el juego al merc
 
 | ID | Riesgo | Impacto 1-4 | Probabilidad A-E | Riesgo total |
 |:-------------:|:---------------|:-------------:|:-------------:|:-------------:|
-| R001         | Problemas con la legislación de los países en cuanto a las micro transacciones, así como también lidiar con los procesos de tributación y auditoría. (Incumplimiento de pago de impuestos, falta o problemas con documentación, incumplimiento de normas, etc) | 1        | C        | Medio       | 
+| R001         | Problemas con la legislación de los países en cuanto a las micro transacciones, así como también lidiar con los procesos de tributación y auditoría. (Incumplimiento de pago de impuestos, normas, falta o problemas con documentación, etc) | 1        | C        | Medio       | 
 
 **Respuesta al riesgo**
 
