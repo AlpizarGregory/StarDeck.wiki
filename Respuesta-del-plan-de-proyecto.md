@@ -62,7 +62,7 @@ Interpretar   el trabajo realizado y observar el desempeño | 0,25 | 0,33 | 0,5 
 gantt
     title Diagrama de Gantt de actividades
     dateFormat  DD-MM-YYYY
-    section Strint 0
+    section Sprint 0
         Identificar usuarios        :20-03-2023, 14d
         Analizar los requerimientos :20-03-2023, 14d
         Dar lineamientos de trabajo :20-03-2023, 14d
@@ -75,7 +75,7 @@ gantt
         Semana Santa                :03-04-2023, 7d
 
 
-    section Strints 1 y 2
+    section Sprints 1 y 2
         Aprender HTML               :10-04-2023, 28d
         Aprender CSS                :10-04-2023, 28d
         Aprender React              :10-04-2023, 28d
@@ -86,7 +86,7 @@ gantt
         Crear plataforma cuentas de usuario     :10-04-2023, 28d
         Desarrollar administración de cartas    :10-04-2023, 28d
 
-    section Strints 3 y 4
+    section Sprints 3 y 4
         Agregar interfaz para configuración de planetas     :08-05-2023, 28d
         Implementar sistema de cartas, deck y aleatoriedad  :08-05-2023, 28d
         Desarrollar interfaz de juego                       :08-05-2023, 28d
