@@ -21,11 +21,10 @@ Para el desarrollo del videojuego, se utilizarán las herramientas de software:
 | Roles | Gregory Alpízar | Luis Delgado | Bryan Gómez | Daniel Zúñiga |
 |----------|----------|----------|----------|----------|
 | Desarrollador | X | X | X | X |
-| Analista de Negocio | - | X | - | - |
-| Líder Técnico | X | - | - | - |
+| Líder Técnico | - | - | - | X |
 | Líder de Pruebas | X | - | - | - |
-| Administrador DB | - | - | - | X |
+| Administrador DB | - | X | - | - |
 | Administrador de Proyectos | - | X | - | - |
 | Administrador de Infraestructura | - | - | - | X |
 | Diseñador Gráfico | - | - | X | - |
-| Diseñador UX | - | - | X | - |
+| Diseñador UX | X | - | X | - |
