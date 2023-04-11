@@ -1,1 +1,1 @@
-Welcome to the StarDeck wiki!
+Bienvenido a la Wiki de Star Deck, proyecto realizado para X-Blizzard.
