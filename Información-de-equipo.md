@@ -1,5 +1,3 @@
-# Información de equipo
-
 En este apartado se define la estructura de trabajo del equipo involucrado en el proyecto StarDeck, todo lo correspondiente a sus miembros y los roles de cada uno. 
 
 Esencialmente existen dos quipos de trabajo definidos: 
