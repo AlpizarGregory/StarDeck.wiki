@@ -83,8 +83,8 @@ gantt
         Aprender JavaScript         :10-04-2023, 28d
         Desarrollar base de datos   :10-04-2023, 28d
         Implementar API             :10-04-2023, 28d
-        Crear plataforma de creación de cuentas, inicio y cierre de sesión  :10-04-2023, 28d
-        Desarrollar interfaz para que el administrador pueda crear cartas   :10-04-2023, 28d
+        Crear plataforma cuentas de usuario     :10-04-2023, 28d
+        Desarrollar administración de cartas    :10-04-2023, 28d
 
     section Strints 3 y 4
         Agregar interfaz para configuración de planetas     :08-05-2023, 28d
@@ -100,5 +100,4 @@ gantt
         Hacer pruebas de optimización y funcionamiento              :05-06-2023, 28d
         Establecer alcance máximo del software con el cliente       :05-06-2023, 28d
         Interpretar el trabajo realizado y observar el desempeño    :05-06-2023, 28d
-
 ```
