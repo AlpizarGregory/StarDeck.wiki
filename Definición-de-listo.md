@@ -1,9 +1,10 @@
 Aquí se definirán los criterios con los que se definirá si una funcionalidad está lista para ser marcada como finalizada.
 
 ### Docmentación y código
+El código debe estar completo y revisado.
 Documentar internamente el código según los estándares del lenguaje.
 En la documentación debe estar incluida una explicación de cómo utilizar esta funcionalidad, qué conexiones tiene con otras funcionalidades.
-El código debe estar revisado.
+
 
 ### Diseño
 Asegurar que el diseño cumpla lo establecido.
