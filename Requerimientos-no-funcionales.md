@@ -1,9 +1,5 @@
 
 
-
-
-# Requerimientos no funcionales
-
 * Documentación precisa y explícita.
 * _definir con el cliente la cantidad de errores aceptados_
 * Permitir la conexión con el sistema de compras que desarrollará otra empresa.
