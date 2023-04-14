@@ -7,7 +7,7 @@ Aquí se definirán los criterios con los que se definirá si una funcionalidad 
 
 
 ## Diseño
-Asegurar que el diseño cumpla lo establecido.
+* Haber revisado el diseño.
 
 ## Probado
 * Haber hecho pruebas unitarias.
