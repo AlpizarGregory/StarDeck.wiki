@@ -1,4 +1,3 @@
-# Definición de listo
 Aquí se definirán los criterios con los que se definirá si una funcionalidad está lista para ser marcada como finalizada.
 
 ### Docmentación y código
